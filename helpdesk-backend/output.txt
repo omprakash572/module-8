@@ -1,0 +1,10 @@
+
+--- Testing Register ---
+Registering user: test_bdd7b249@example.com
+Status: 500
+Error Response: {
+  "success": false,
+  "message": "next is not a function"
+}
+
+Skipping validation tests due to register failure
